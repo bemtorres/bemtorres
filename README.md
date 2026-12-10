@@ -87,9 +87,74 @@ Estos repositorios pertenecen a la comunidad **Café y Código** y reúnen ejerc
 
 ## 🏫 Docencia
 
-- **Santo Tomás** — lógica, programación y bases de datos
-- **Duoc UC** — desarrollo web, calidad, arquitectura y trabajo por competencias
-- **INACAP** — red de colaboración y comunidad docente
+### Instituto Profesional Santo Tomás
+
+**Docente en Informática** · 03/2025 – presente · San Joaquín
+
+Ramos y responsabilidades:
+
+- Desarrollo de .NET
+- Patrones de diseño
+- Programación en Android
+- Fundamentos de Programación Orientada a Objetos
+- Docencia de práctica y Actividad de Titulación
+- Participación en la defensa de título para Analista Programador
+
+### INACAP Sur
+
+**Docente en Informática** · 03/2025 – presente · Macul
+
+Asignaturas:
+
+- Introducción a la Programación Segura
+- Modelamiento de Soluciones Informáticas
+- Programación Front End
+- Programación Back End
+- Ingeniería de Software
+- Proyecto de Integración
+- Proyecto Integrado
+- Fundamento y Programación en Videojuegos (Unity)
+- Programación Orientada a Objeto para Videojuegos
+
+### Duoc UC — Sede San Joaquín
+
+**Docente Escuela de Informática** · 08/2022 – 02/2025 · San Joaquín, Chile
+
+Asignaturas impartidas:
+
+- Programación de Algoritmos (Python)
+- Diseño de Prototipos
+- Ingeniería de Requisitos
+- Calidad de Software
+- Arquitectura de Software
+- Integración de Plataformas (API REST)
+- Consulta de Base de Datos (Oracle)
+- Programación de Base de Datos (Oracle Cloud)
+- Programación Web (HTML, CSS, JavaScript y Django)
+- Inteligencia de Negocios (ETL y Power BI)
+- Programación de Aplicaciones Móviles (Ionic Angular)
+
+### Duoc UC — Campus Virtual
+
+- Programación Web (HTML, CSS, JavaScript y Django)
+- Taller de programación de algoritmos II (Java)
+
+### Diseño y desarrollo instruccional
+
+**Diseñador y Desarrollador Instruccional de Maleta Didáctica Informática** · 2024 · Duoc UC
+
+- Diseño de la maleta didáctica en malla nueva 2024 para la Escuela de Informática, en los ramos de Analista Programador e Ingeniería en Informática.
+- **FULLSTACK I:** desarrollador de la asignatura.
+- **FULLSTACK II:** diseñador de las evaluaciones.
+
+### Otras labores en Duoc UC
+
+- 2023 — Docente Campus Virtual
+- 2022 / 2024 — Docente CITT, Sede San Joaquín
+- 2022 / 2023 — Docente de inclusión en el Programa de Acompañamiento a Estudiantes con Discapacidad (PAEDIS)
+- 2023 (S2) / 2024 (S2) — Taller de Fotografía
+- 2023 (S2) — Asesor Tecnológico de la Unidad de Apoyo Pedagógico (UAP)
+- 2024 — Desarrollo de proyectos tecnológicos para la institución
 
 ## 📫 Contacto
 
@@ -103,7 +168,7 @@ Estos repositorios pertenecen a la comunidad **Café y Código** y reúnen ejerc
 
 ### 📊 GitHub Stats
 
-![Estadísticas](https://github-readme-stats.vercel.app/api?username=bemtorres&show_icons=true)
+<!-- ![Estadísticas](https://github-readme-stats.vercel.app/api?username=bemtorres&show_icons=true) -->
 
 ![Estadísticas](https://github-readme-stats-bemtorres.vercel.app/api?username=bemtorres&show_icons=true)
 
