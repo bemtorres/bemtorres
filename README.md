@@ -31,9 +31,13 @@ Estos son algunos de los proyectos que estoy desarrollando o manteniendo públic
 | 🎙️ **VoxStudio** | Plataforma de IA para crear agentes que conversan entre ellos | [GitHub](https://github.com/bemtorres/VoxStudio) |
 | ⚙️ **KairoAgents** | Agentes de IA disponibles mediante SDK | [GitHub](https://github.com/bemtorres/KairoAgents) · [npm](https://www.npmjs.com/package/kairo-agents) |
 | 💬 **hubdox-chat-sdk** | Widget de chatbot open source para conexiones múltiples | [GitHub](https://github.com/bemtorres/hubdox-chat-sdk) |
+
+### 🧩 Extensiones
+
+| Proyecto | Qué es | Link |
+|---|---|---|
 | 🧩 **InstaControls** | Extensión de Chrome con controles y utilidades para Instagram | [GitHub](https://github.com/bemtorres/InstaControls-extension) · [Chrome Web Store](https://chromewebstore.google.com/detail/instacontrols/nbedojpdjdplidlgkadaakphpgabmgho) |
 | 💥 **WebBlaster** | Extensión de Chrome con dinámica de disparos | [GitHub](https://github.com/bemtorres/webblaster-extension) |
-| 🔦 **LaserPoint** | Proyecto experimental de software y hardware | [GitHub](https://github.com/bemtorres/LaserPoint) |
 
 ### Desarrollo y productos
 
@@ -51,14 +55,25 @@ Estos son algunos de los proyectos que estoy desarrollando o manteniendo públic
 | 🧩 **PWA Icon Maker** | Herramienta para crear iconos de aplicaciones PWA | [GitHub](https://github.com/bemtorres/pwa-icon-maker) |
 | 🗄️ **Oracle User Manager** | Herramienta de administración de usuarios Oracle | [GitHub](https://github.com/bemtorres/oracle-user-manager) |
 
-### Arquitectura y propuestas pedagógicas
+### ☕ Propuesta educativa Café y Código
+
+**Café y Código** es una propuesta educativa abierta para aprender programación, arquitectura de software e inteligencia artificial mediante recursos prácticos, proyectos y comunidades de aprendizaje.
 
 | Proyecto | Qué es | Link |
 |---|---|---|
+| ☕ **Café y Código** | Plataforma educativa con cursos, rutas, material didáctico y proyectos de programación | [GitHub](https://github.com/bemtorres/cafe-codigo) · [cafeycodigo.org](https://cafeycodigo.org) |
 | 🧱 **4+1 Model** | Herramienta para diseñar modelos de arquitectura 4+1 | [GitHub](https://github.com/bemtorres/4plus1model) · [Sitio](https://4plus1model.cafeycodigo.org/) |
 | 🧭 **C4 Model** | Herramienta para diseñar modelos de arquitectura C4 | [GitHub](https://github.com/bemtorres/c4model) · [Sitio](https://c4model.cafeycodigo.org/) |
 | 🗣️ **Comunidad CHI** | Espacio para aprender a hablar en CHI | [GitHub](https://github.com/bemtorres/comunidad-chi) |
 | ⚖️ **Ley 21.719 Toolkit** | Investigación y herramientas de consulta sobre la Ley 21.719 | [GitHub](https://github.com/bemtorres/Ley-21719-Toolkit) |
+
+Principios de la propuesta:
+
+- **Aprender haciendo:** rutas prácticas que conectan lógica, programación e IA con productos concretos.
+- **IA con criterio:** uso de IA para explorar, prototipar, revisar y aprender, manteniendo el razonamiento humano en el centro.
+- **Arquitectura visible:** herramientas como 4+1 y C4 para explicar, diseñar y comunicar soluciones informáticas.
+- **Comunidades que comparten:** materiales, herramientas y experiencias reutilizables para docentes y estudiantes.
+- **Gamificación y proyectos:** experiencias motivadoras que convierten el aprendizaje en práctica sostenida.
 
 ### Juegos y proyectos personales
 
@@ -68,13 +83,6 @@ Estos son algunos de los proyectos que estoy desarrollando o manteniendo públic
 | 🎮 **Game Room** | Sistema de juegos | [GitHub](https://github.com/bemtorres/game-room) |
 | 🛍️ **Rawrshop Old** | Tienda online | [GitHub](https://github.com/bemtorres/rawrshop-old) |
 | 🧪 **Pseint Pokémon 1G** | Mi primer proyecto publicado en GitHub: juego de Pokémon en PSeInt | [GitHub](https://github.com/bemtorres/Pseint_pokemon1g) |
-
-### Propuestas pedagógicas
-
-- **Aprender haciendo:** rutas prácticas que conectan lógica, programación e IA con productos concretos.
-- **IA con criterio:** uso de IA como apoyo para explorar, prototipar, revisar y aprender, manteniendo el razonamiento humano en el centro.
-- **Aulas accesibles:** diseño de apoyos y adecuaciones que permitan acompañar trayectorias de aprendizaje diversas.
-- **Comunidades que comparten:** materiales, herramientas y experiencias reutilizables para docentes y estudiantes.
 
 ### Proyectos docentes y ejemplos de aula
 
@@ -91,13 +99,11 @@ Estos repositorios pertenecen a la comunidad **Café y Código** y reúnen ejerc
 | 📚 **Library for Everyone** | Plantilla para trabajar flujos de una tienda o biblioteca online | [GitHub](https://github.com/cafeycodigo/Library-for-everyone-template) |
 | 🎸 **MusicPro Core** | Desarrollo completo y arquitectura de integración | [GitHub](https://github.com/cafeycodigo/musicpro-core) · [Demo](https://cafeycodigo.github.io/musicpro-core/) |
 
-## 🧰 Habilidades
-
-- **Programación:** Python · JavaScript · Java · C++ · PHP · HTML/CSS · Kotlin · C# · Ruby
-- **IA aplicada:** prompt engineering · chatbots · OpenAI API · automatización · diseño de propuestas pedagógicas con IA
-- **EdTech e ingeniería:** diseño instruccional · SQL/NoSQL · Git · Linux/Terminal · Scrum · C4/4+1 · Unity
-
 ## 🏫 Docencia
+
+Mi experiencia docente me permite abordar de manera integral las asignaturas de **primer y segundo año** de carreras informáticas, acompañando a estudiantes en la construcción de sus fundamentos técnicos y profesionales. 
+
+Mi trabajo se enfoca especialmente en estudiantes que están iniciando su formación. Busco que cada estudiante desarrolle pensamiento **analítico y crítico**, aprenda a construir soluciones paso a paso y genere una lógica propia mediante la investigación constante, la práctica y la perseverancia. Enseñar programación no es solo transmitir sintaxis: es ayudar a observar problemas, formular preguntas, probar ideas, aprender de los errores y avanzar con constancia hasta convertir una dificultad en aprendizaje.
 
 ### Formación y enfoque
 
@@ -179,10 +185,6 @@ Asignaturas impartidas:
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/benjamin-mora-torres/)
 - ⌨️ [GitHub](https://github.com/bemtorres)
-- ☕ [cafeycodigo.org](https://cafeycodigo.org)
-- 💜 [sara3a.cl](https://sara3a.cl)
-- 🪙 [puntoevento.cl](https://puntoevento.cl)
-
 ---
 
 ### 📊 GitHub Stats
