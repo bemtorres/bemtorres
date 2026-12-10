@@ -6,6 +6,10 @@
 
 Soy docente y desarrollador en Santiago, Chile. Diseño productos digitales, experiencias de aprendizaje y propuestas pedagógicas con apoyo de IA. Me interesa conectar la programación con problemas reales: crear herramientas útiles, enseñar con claridad y construir comunidades que aprendan haciendo.
 
+## 🤝 ¿Tienes un proyecto?
+
+Si quieres desarrollar una idea o producto digital, [conversemos por LinkedIn](https://www.linkedin.com/in/benjamin-mora-torres/). Podemos colaborar como **freelance**, construir el proyecto como **founders** o evaluar una participación mediante **equity**, según el alcance y la propuesta.
+
 ## 🚀 Proyectos públicos
 
 Estos son algunos de los proyectos que estoy desarrollando o manteniendo públicamente, desde productos digitales hasta herramientas de aprendizaje y experimentación tecnológica.
@@ -86,6 +90,13 @@ Estos repositorios pertenecen a la comunidad **Café y Código** y reúnen ejerc
 - **EdTech e ingeniería:** diseño instruccional · SQL/NoSQL · Git · Linux/Terminal · Scrum · C4/4+1 · Unity
 
 ## 🏫 Docencia
+
+### Formación y enfoque
+
+- **Diplomado en Docencia e Innovación de la Educación Superior** — Postgrados, Universidad Autónoma.
+- Creador de material didáctico para programación, tecnología y educación superior.
+- Diseñador instruccional de asignaturas, evaluaciones y experiencias de aprendizaje.
+- Investigador y desarrollador de soluciones educativas con gamificación, IA y aprendizaje basado en proyectos.
 
 ### Instituto Profesional Santo Tomás
 
