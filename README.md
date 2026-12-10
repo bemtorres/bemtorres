@@ -6,18 +6,6 @@
 
 Soy docente y desarrollador en Santiago, Chile. Diseño productos digitales, experiencias de aprendizaje y propuestas pedagógicas con apoyo de IA. Me interesa conectar la programación con problemas reales: crear herramientas útiles, enseñar con claridad y construir comunidades que aprendan haciendo.
 
-🌐 **Página de presentación:** abre `index.html` en tu navegador (o publícala en GitHub Pages).
-
-🚀 **Propuesta profesional (Astro + HeroUI):** el sitio moderno vive en [`site/`](site/) — Navbar, Cards, Chips, modo oscuro, islas React y build estático verificado (`npm run build` ✅). Para desarrollarlo:
-
-```bash
-cd site
-npm install
-npm run dev    # http://localhost:4321
-```
-
-💀 **Terminal hacker + roadmap:** comandos, modos, batallas y propuestas futuras para la comunidad en [`site/TERMINAL.md`](site/TERMINAL.md).
-
 ## 🚀 Proyectos públicos
 
 Estos son algunos de los proyectos que estoy desarrollando o manteniendo públicamente, desde productos digitales hasta herramientas de aprendizaje y experimentación tecnológica.
