@@ -6,6 +6,14 @@
 
 Soy docente y desarrollador en Santiago, Chile. Diseño productos digitales, experiencias de aprendizaje y propuestas pedagógicas con apoyo de IA. Me interesa conectar la programación con problemas reales: crear herramientas útiles, enseñar con claridad y construir comunidades que aprendan haciendo.
 
+## ☕ Creador de Café y Código
+
+Soy el creador de [cafeycodigo.org](https://cafeycodigo.org), una comunidad y plataforma educativa de programación que recibe más de **5.000 visitas semanales**.
+
+- 📺 **Canal de YouTube:** [ADN Code](https://www.youtube.com/@adncode)
+- 🐍 **Curso completo de Django:** HTML, CSS, Django y API REST — [ver curso en YouTube](https://www.youtube.com/watch?v=aPVPiSnl1Vo&list=PLr1Os35AYMZGDQz6bAsHATNtqwNyMoAB6)
+- 🧭 **GitHub:** [cafe-codigo](https://github.com/bemtorres/cafe-codigo)
+
 ## 🤝 ¿Tienes un proyecto?
 
 Si quieres desarrollar una idea o producto digital, [conversemos por LinkedIn](https://www.linkedin.com/in/benjamin-mora-torres/). Podemos colaborar como **freelance**, construir el proyecto como **founders** o evaluar una participación mediante **equity**, según el alcance y la propuesta.
@@ -14,23 +22,7 @@ Si quieres desarrollar una idea o producto digital, [conversemos por LinkedIn](h
 
 Estos son algunos de los proyectos que estoy desarrollando o manteniendo públicamente, desde productos digitales hasta herramientas de aprendizaje y experimentación tecnológica.
 
-### Desarrollo y productos
-
-| Proyecto | Qué es | Link |
-|---|---|---|
-| ☕ **Café y Código** | Plataforma gratuita en español con cursos y rutas de programación, web, bases de datos, Git, Linux e IA | [GitHub](https://github.com/bemtorres/cafe-codigo) · [cafeycodigo.org](https://cafeycodigo.org) |
-| 💜 **SARA 3A** | Sistema de acompañamiento y registro de adecuaciones curriculares | [sara3a.cl](https://sara3a.cl) |
-| 🪙 **PuntoEvento** | Fidelización, eventos corporativos, billetera de puntos y ticketing QR | [puntoevento.cl](https://puntoevento.cl) |
-| 🎵 **MusicCheck** | Herramienta de análisis y apoyo musical | [GitHub](https://github.com/bemtorres/MusicCheck) |
-| 🎵 **OpenTune** | Aplicación open source de corrección de tono y auto-tune en tiempo real con JUCE | [GitHub](https://github.com/bemtorres/opentune) |
-| 🛒 **CompraCL** | API e interfaz para consultar información de Mercado Público | [GitHub](https://github.com/bemtorres/CompraCL) · [Demo](https://bemtorres.github.io/CompraCL/) |
-| 🏷️ **TagChile** | Visualización de tags y tendencias de Chile | [GitHub](https://github.com/bemtorres/tagchile) · [Demo](https://bemtorres.github.io/tagchile/) |
-| 📷 **PhotoDroid** | Limpiador de archivos basura para dispositivos móviles | [GitHub](https://github.com/bemtorres/PhotoDroid) · [Demo](https://bemtorres.github.io/PhotoDroid/) |
-| 🧰 **Widkit** | Herramienta de apoyo para docentes | [GitHub](https://github.com/bemtorres/widkit) |
-| 🧩 **PWA Icon Maker** | Herramienta para crear iconos de aplicaciones PWA | [GitHub](https://github.com/bemtorres/pwa-icon-maker) |
-| 🗄️ **Oracle User Manager** | Herramienta de administración de usuarios Oracle | [GitHub](https://github.com/bemtorres/oracle-user-manager) |
-
-### IA y experimentación
+### 🤖 IA y experimentación
 
 | Proyecto | Qué es | Link |
 |---|---|---|
@@ -42,6 +34,22 @@ Estos son algunos de los proyectos que estoy desarrollando o manteniendo públic
 | 🧩 **InstaControls** | Extensión de Chrome con controles y utilidades para Instagram | [GitHub](https://github.com/bemtorres/InstaControls-extension) · [Chrome Web Store](https://chromewebstore.google.com/detail/instacontrols/nbedojpdjdplidlgkadaakphpgabmgho) |
 | 💥 **WebBlaster** | Extensión de Chrome con dinámica de disparos | [GitHub](https://github.com/bemtorres/webblaster-extension) |
 | 🔦 **LaserPoint** | Proyecto experimental de software y hardware | [GitHub](https://github.com/bemtorres/LaserPoint) |
+
+### Desarrollo y productos
+
+| Proyecto | Qué es | Link |
+|---|---|---|
+| ☕ **Café y Código** | Comunidad y plataforma educativa con cursos y rutas de programación, web, bases de datos, Git, Linux e IA; más de 5.000 visitas semanales | [GitHub](https://github.com/bemtorres/cafe-codigo) · [cafeycodigo.org](https://cafeycodigo.org) |
+| 💜 **SARA 3A** | Sistema de acompañamiento y registro de adecuaciones curriculares | [sara3a.cl](https://sara3a.cl) |
+| 🪙 **PuntoEvento** | Fidelización, eventos corporativos, billetera de puntos y ticketing QR | [puntoevento.cl](https://puntoevento.cl) |
+| 🎵 **MusicCheck** | Herramienta de análisis y apoyo musical | [GitHub](https://github.com/bemtorres/MusicCheck) |
+| 🎵 **OpenTune** | Aplicación open source de corrección de tono y auto-tune en tiempo real con JUCE | [GitHub](https://github.com/bemtorres/opentune) |
+| 🛒 **CompraCL** | API e interfaz para consultar información de Mercado Público | [GitHub](https://github.com/bemtorres/CompraCL) · [Demo](https://bemtorres.github.io/CompraCL/) |
+| 🏷️ **TagChile** | Visualización de tags y tendencias de Chile | [GitHub](https://github.com/bemtorres/tagchile) · [Demo](https://bemtorres.github.io/tagchile/) |
+| 📷 **PhotoDroid** | Limpiador de archivos basura para dispositivos móviles | [GitHub](https://github.com/bemtorres/PhotoDroid) · [Demo](https://bemtorres.github.io/PhotoDroid/) |
+| 🧰 **Widkit** | Herramienta de apoyo para docentes | [GitHub](https://github.com/bemtorres/widkit) |
+| 🧩 **PWA Icon Maker** | Herramienta para crear iconos de aplicaciones PWA | [GitHub](https://github.com/bemtorres/pwa-icon-maker) |
+| 🗄️ **Oracle User Manager** | Herramienta de administración de usuarios Oracle | [GitHub](https://github.com/bemtorres/oracle-user-manager) |
 
 ### Arquitectura y propuestas pedagógicas
 
