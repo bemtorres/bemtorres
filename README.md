@@ -1,6 +1,124 @@
-## Hi there 👋
+# Hola, soy Benjamín Mora Torres 👋 ☕
+
+> **Ingeniero en Informática · Desarrollador · Docente · Creador de comunidades que aprenden programando**
+>
+> *La IA puede escribir código. Tú debes saber qué construir.*
+
+Soy docente y desarrollador en Santiago, Chile. Diseño productos digitales, experiencias de aprendizaje y propuestas pedagógicas con apoyo de IA. Me interesa conectar la programación con problemas reales: crear herramientas útiles, enseñar con claridad y construir comunidades que aprendan haciendo.
+
+🌐 **Página de presentación:** abre `index.html` en tu navegador (o publícala en GitHub Pages).
+
+🚀 **Propuesta profesional (Astro + HeroUI):** el sitio moderno vive en [`site/`](site/) — Navbar, Cards, Chips, modo oscuro, islas React y build estático verificado (`npm run build` ✅). Para desarrollarlo:
+
+```bash
+cd site
+npm install
+npm run dev    # http://localhost:4321
+```
+
+💀 **Terminal hacker + roadmap:** comandos, modos, batallas y propuestas futuras para la comunidad en [`site/TERMINAL.md`](site/TERMINAL.md).
+
+## 🚀 Proyectos públicos
+
+Estos son algunos de los proyectos que estoy desarrollando o manteniendo públicamente, desde productos digitales hasta herramientas de aprendizaje y experimentación tecnológica.
+
+### Desarrollo y productos
+
+| Proyecto | Qué es | Link |
+|---|---|---|
+| ☕ **Café y Código** | Plataforma gratuita en español con cursos y rutas de programación, web, bases de datos, Git, Linux e IA | [GitHub](https://github.com/bemtorres/cafe-codigo) · [cafeycodigo.org](https://cafeycodigo.org) |
+| 💜 **SARA 3A** | Sistema de acompañamiento y registro de adecuaciones curriculares | [sara3a.cl](https://sara3a.cl) |
+| 🪙 **PuntoEvento** | Fidelización, eventos corporativos, billetera de puntos y ticketing QR | [puntoevento.cl](https://puntoevento.cl) |
+| 🎵 **MusicCheck** | Herramienta de análisis y apoyo musical | [GitHub](https://github.com/bemtorres/MusicCheck) |
+| 🎵 **OpenTune** | Aplicación open source de corrección de tono y auto-tune en tiempo real con JUCE | [GitHub](https://github.com/bemtorres/opentune) |
+| 🛒 **CompraCL** | API e interfaz para consultar información de Mercado Público | [GitHub](https://github.com/bemtorres/CompraCL) · [Demo](https://bemtorres.github.io/CompraCL/) |
+| 🏷️ **TagChile** | Visualización de tags y tendencias de Chile | [GitHub](https://github.com/bemtorres/tagchile) · [Demo](https://bemtorres.github.io/tagchile/) |
+| 📷 **PhotoDroid** | Limpiador de archivos basura para dispositivos móviles | [GitHub](https://github.com/bemtorres/PhotoDroid) · [Demo](https://bemtorres.github.io/PhotoDroid/) |
+| 🧰 **Widkit** | Herramienta de apoyo para docentes | [GitHub](https://github.com/bemtorres/widkit) |
+| 🧩 **PWA Icon Maker** | Herramienta para crear iconos de aplicaciones PWA | [GitHub](https://github.com/bemtorres/pwa-icon-maker) |
+| 🗄️ **Oracle User Manager** | Herramienta de administración de usuarios Oracle | [GitHub](https://github.com/bemtorres/oracle-user-manager) |
+
+### IA y experimentación
+
+| Proyecto | Qué es | Link |
+|---|---|---|
+| 🤖 **mbot** | Prueba de concepto de IA pedagógica con RAG | [GitHub](https://github.com/bemtorres/mbot) |
+| 🧠 **theythink-ai** | Comunidad de agentes de IA que colaboran y se conocen entre sí | [GitHub](https://github.com/bemtorres/theythink-ai) |
+| 🎙️ **VoxStudio** | Plataforma de IA para crear agentes que conversan entre ellos | [GitHub](https://github.com/bemtorres/VoxStudio) |
+| ⚙️ **KairoAgents** | Agentes de IA disponibles mediante SDK | [GitHub](https://github.com/bemtorres/KairoAgents) · [npm](https://www.npmjs.com/package/kairo-agents) |
+| 💬 **hubdox-chat-sdk** | Widget de chatbot open source para conexiones múltiples | [GitHub](https://github.com/bemtorres/hubdox-chat-sdk) |
+| 🧩 **InstaControls** | Extensión de Chrome con controles y utilidades para Instagram | [GitHub](https://github.com/bemtorres/InstaControls-extension) · [Chrome Web Store](https://chromewebstore.google.com/detail/instacontrols/nbedojpdjdplidlgkadaakphpgabmgho) |
+| 💥 **WebBlaster** | Extensión de Chrome con dinámica de disparos | [GitHub](https://github.com/bemtorres/webblaster-extension) |
+| 🔦 **LaserPoint** | Proyecto experimental de software y hardware | [GitHub](https://github.com/bemtorres/LaserPoint) |
+
+### Arquitectura y propuestas pedagógicas
+
+| Proyecto | Qué es | Link |
+|---|---|---|
+| 🧱 **4+1 Model** | Herramienta para diseñar modelos de arquitectura 4+1 | [GitHub](https://github.com/bemtorres/4plus1model) · [Sitio](https://4plus1model.cafeycodigo.org/) |
+| 🧭 **C4 Model** | Herramienta para diseñar modelos de arquitectura C4 | [GitHub](https://github.com/bemtorres/c4model) · [Sitio](https://c4model.cafeycodigo.org/) |
+| 🗣️ **Comunidad CHI** | Espacio para aprender a hablar en CHI | [GitHub](https://github.com/bemtorres/comunidad-chi) |
+| ⚖️ **Ley 21.719 Toolkit** | Investigación y herramientas de consulta sobre la Ley 21.719 | [GitHub](https://github.com/bemtorres/Ley-21719-Toolkit) |
+
+### Juegos y proyectos personales
+
+| Proyecto | Qué es | Link |
+|---|---|---|
+| 🕹️ **VersusController** | Sistema de gameplay y administración de combates | [GitHub](https://github.com/bemtorres/VersusController) · [FightControl](https://github.com/bemtorres/FightControl) |
+| 🎮 **Game Room** | Sistema de juegos | [GitHub](https://github.com/bemtorres/game-room) |
+| 🛍️ **Rawrshop Old** | Tienda online | [GitHub](https://github.com/bemtorres/rawrshop-old) |
+| 🧪 **Pseint Pokémon 1G** | Mi primer proyecto publicado en GitHub: juego de Pokémon en PSeInt | [GitHub](https://github.com/bemtorres/Pseint_pokemon1g) |
+
+### Propuestas pedagógicas
+
+- **Aprender haciendo:** rutas prácticas que conectan lógica, programación e IA con productos concretos.
+- **IA con criterio:** uso de IA como apoyo para explorar, prototipar, revisar y aprender, manteniendo el razonamiento humano en el centro.
+- **Aulas accesibles:** diseño de apoyos y adecuaciones que permitan acompañar trayectorias de aprendizaje diversas.
+- **Comunidades que comparten:** materiales, herramientas y experiencias reutilizables para docentes y estudiantes.
+
+### Proyectos docentes y ejemplos de aula
+
+Estos repositorios pertenecen a la comunidad **Café y Código** y reúnen ejercicios, demostraciones y proyectos utilizados para enseñar desarrollo web, APIs, testing, Android, arquitectura y bases de datos.
+
+| Proyecto | Qué es | Link |
+|---|---|---|
+| 🧪 **Selenium Test Visor** | Ejemplo de pruebas automatizadas con Selenium | [GitHub](https://github.com/cafeycodigo/selenium-test-visor) |
+| 🌐 **Django Services Client Provider REST** | Ejemplo de API REST con Django | [GitHub](https://github.com/cafeycodigo/django-services-client-provider-rest) |
+| 📡 **MQTT Web** | Ejemplo de comunicación web usando MQTT | [GitHub](https://github.com/cafeycodigo/mqtt-web) |
+| 🔔 **ToastLink** | Comunicación simultánea entre Android y web | [GitHub](https://github.com/cafeycodigo/ToastLink) |
+| ☕ **Curso Java DAO DB** | Curso práctico de Java, DAO y bases de datos | [GitHub](https://github.com/cafeycodigo/curso-java-dao-db) · [Curso](https://curso-java.cafeycodigo.org) |
+| 🧾 **Sistema POS HTML** | Ejemplo web de un sistema de punto de venta | [GitHub](https://github.com/cafeycodigo/sistema-pos-html) |
+| 📚 **Library for Everyone** | Plantilla para trabajar flujos de una tienda o biblioteca online | [GitHub](https://github.com/cafeycodigo/Library-for-everyone-template) |
+| 🎸 **MusicPro Core** | Desarrollo completo y arquitectura de integración | [GitHub](https://github.com/cafeycodigo/musicpro-core) · [Demo](https://cafeycodigo.github.io/musicpro-core/) |
+
+## 🧰 Habilidades
+
+- **Programación:** Python · JavaScript · Java · C++ · PHP · HTML/CSS · Kotlin · C# · Ruby
+- **IA aplicada:** prompt engineering · chatbots · OpenAI API · automatización · diseño de propuestas pedagógicas con IA
+- **EdTech e ingeniería:** diseño instruccional · SQL/NoSQL · Git · Linux/Terminal · Scrum · C4/4+1 · Unity
+
+## 🏫 Docencia
+
+- **Santo Tomás** — lógica, programación y bases de datos
+- **Duoc UC** — desarrollo web, calidad, arquitectura y trabajo por competencias
+- **INACAP** — red de colaboración y comunidad docente
+
+## 📫 Contacto
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/benjamin-mora-torres/)
+- ⌨️ [GitHub](https://github.com/bemtorres)
+- ☕ [cafeycodigo.org](https://cafeycodigo.org)
+- 💜 [sara3a.cl](https://sara3a.cl)
+- 🪙 [puntoevento.cl](https://puntoevento.cl)
+
+---
+
+### 📊 GitHub Stats
 
 ![Estadísticas](https://github-readme-stats.vercel.app/api?username=bemtorres&show_icons=true)
 
-
 ![Estadísticas](https://github-readme-stats-bemtorres.vercel.app/api?username=bemtorres&show_icons=true)
+
+---
+
+*Hecho con mucho cariño (y café) ☕ — Santiago, Chile*

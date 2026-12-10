@@ -1,0 +1,132 @@
+---
+import Layout from "../layouts/Layout.astro";
+import SectionHead from "../components/SectionHead.astro";
+import SiteNavbar from "../components/SiteNavbar";
+import Hero from "../components/Hero";
+import Experience from "../components/Experience";
+import Projects from "../components/Projects";
+import Skills from "../components/Skills";
+import Contact from "../components/Contact";
+import TerminalWidget from "../components/TerminalWidget";
+
+const year = new Date().getFullYear();
+---
+
+<Layout
+  title="Benjamín Mora Torres — Ingeniero Informático y Docente"
+  description="Benjamín Mora Torres: Ingeniero en Informática, docente (Santo Tomás, Duoc UC, INACAP) y creador de cafeycodigo.org, SARA 3A y PuntoEvento."
+>
+  <SiteNavbar client:load />
+
+  <main>
+    <Hero client:visible />
+
+    <section id="sobre-mi" class="mx-auto max-w-5xl px-6 py-16">
+      <SectionHead
+        index="01 · Sobre mí"
+        title="Programo, enseño y construyo comunidad."
+        description="Mi filosofía es simple: nadie recuerda el contenido exacto de una clase, pero todos recuerdan cómo los hizo sentir quien la enseñó."
+      />
+      <div class="grid gap-6 md:grid-cols-2">
+        <div class="rounded-2xl border border-neutral-200 bg-white p-7 dark:border-neutral-800 dark:bg-neutral-900">
+          <h3 class="mb-3 text-lg font-bold">💛 Por qué enseño</h3>
+          <p class="text-sm text-neutral-600 dark:text-neutral-400">
+            Aprender por tu cuenta no debería sentirse como tener diez pestañas abiertas sin saber
+            por dónde partir. Ordeno ese caos: rutas claras, explicaciones cortas y ejercicios al lado.
+          </p>
+          <p class="mt-3 text-sm text-neutral-600 dark:text-neutral-400">
+            En el aula y en <strong>cafeycodigo.org</strong> trabajo para que cualquier persona —
+            estudiante, junior o alguien cambiando de carrera — avance con confianza, una lección a la vez.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-neutral-200 bg-white p-7 dark:border-neutral-800 dark:bg-neutral-900">
+          <h3 class="mb-3 text-lg font-bold">📌 Datos rápidos</h3>
+          <ul class="grid gap-3 text-sm">
+            <li><strong>🎓 Ingeniero en Informática</strong> con formación de postgrado, enfocado en software y educación.</li>
+            <li><strong>🏫 Docente</strong> en Santo Tomás, Duoc UC e INACAP, con foco en acompañamiento real.</li>
+            <li><strong>🚀 Cofundador y desarrollador</strong> de SARA 3A (inclusión educativa) y PuntoEvento (fidelización y eventos).</li>
+            <li><strong>☕ Creador de cafeycodigo.org</strong>: plataforma gratuita con más de 28 cursos en español.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-5xl px-6">
+      <SectionHead
+        index="02 · Experiencia docente"
+        title="En la sala de clases, no solo en el pizarrón."
+        description="Acompaño trayectorias: del primer 'hola mundo' hasta arquitecturas, bases de datos y proyectos con IA."
+      />
+    </section>
+    <Experience client:visible />
+
+    <section class="mx-auto max-w-5xl px-6">
+      <SectionHead
+        index="03 · Proyectos"
+        title="Productos vivos, construidos con criterio."
+        description="Tres productos en producción: educación abierta, inclusión educativa y fidelización con eventos."
+      />
+    </section>
+    <Projects client:visible />
+
+    <section class="mx-auto max-w-5xl px-6">
+      <SectionHead
+        index="04 · Habilidades"
+        title="Lo que enseño (y uso todos los días)."
+        description="Programación, IA aplicada e ingeniería de software con foco educativo."
+      />
+    </section>
+    <Skills client:visible />
+
+    <section id="formacion" class="mx-auto max-w-5xl px-6 py-16">
+      <div class="grid gap-6 rounded-2xl border-2 border-dashed border-neutral-300 bg-neutral-50 p-7 dark:border-neutral-700 dark:bg-neutral-900 md:grid-cols-2">
+        <div>
+          <h3 class="mb-2 text-lg font-bold">🎓 Formación</h3>
+          <p class="text-sm text-neutral-600 dark:text-neutral-400">
+            <strong>Ingeniero en Informática</strong> + formación de postgrado. Aprendizaje permanente:
+            cada semestre vuelvo al aula como estudiante además de profe.
+          </p>
+        </div>
+        <div>
+          <h3 class="mb-2 text-lg font-bold">🌱 Enfoque</h3>
+          <p class="text-sm text-neutral-600 dark:text-neutral-400">
+            Lógica · Criterio · Inteligencia Artificial. Enseñar a pensar antes que a copiar: detectar
+            errores de la IA y convertir código generado en software real.
+          </p>
+        </div>
+      </div>
+      <div class="mt-6 rounded-2xl bg-neutral-900 p-10 text-center text-white dark:bg-neutral-800">
+        <p class="mx-auto mb-2 max-w-2xl text-2xl font-extrabold">
+          “Casi nunca recordamos el contenido de una clase. Pero sí recordamos cómo nos hizo sentir quien la enseñó.”
+        </p>
+        <span class="font-mono text-sm text-orange-300">— mi brújula como docente ☕</span>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-5xl px-6">
+      <SectionHead
+        index="05 · Contacto"
+        title="¿Tomamos un café (virtual o real)?"
+        description="Charlas, colaboraciones, docencia o simplemente conversar de código y educación."
+      />
+    </section>
+    <Contact client:visible />
+  </main>
+
+  <TerminalWidget client:load />
+
+  <footer class="mt-10 bg-neutral-900 py-12 text-white dark:bg-black">
+    <div class="mx-auto max-w-5xl px-6">
+      <p class="mb-2 text-3xl font-extrabold">
+        Hecho con <span class="text-orange-300">criterio profesional</span> (y café). ☕
+      </p>
+      <p class="mb-6 text-neutral-400">
+        Benjamín Mora Torres — Ingeniero en Informática, docente y creador de comunidades que aprenden programando.
+      </p>
+      <div class="flex flex-wrap justify-between gap-4 border-t border-neutral-700 pt-6 font-mono text-xs text-neutral-400">
+        <span>© {year} Benjamín Mora Torres · Santiago, Chile</span>
+        <span>Astro + HeroUI · cafeycodigo.org · sara3a.cl · puntoevento.cl</span>
+      </div>
+    </div>
+  </footer>
+</Layout>
