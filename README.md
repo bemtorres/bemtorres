@@ -14,6 +14,13 @@ Soy el creador de [cafeycodigo.org](https://cafeycodigo.org), una comunidad y pl
 - 🐍 **Curso completo de Django:** HTML, CSS, Django y API REST — [ver curso en YouTube](https://www.youtube.com/watch?v=aPVPiSnl1Vo&list=PLr1Os35AYMZGDQz6bAsHATNtqwNyMoAB6)
 - 🧭 **GitHub:** [cafe-codigo](https://github.com/bemtorres/cafe-codigo)
 
+### 🚀 Nueva propuesta: Café y Código Academy
+
+Una evolución de Café y Código orientada a reunir formación, herramientas visuales y experiencias prácticas para aprender programación, arquitectura de software, bases de datos e inteligencia artificial.
+
+- 🏫 **Academy:** [cafeycodigo.org/app](https://cafeycodigo.org/app/)
+- 🎨 **Propuesta visual y branding:** [cafeycodigo.org/test/branding](https://cafeycodigo.org/test/branding/)
+
 ## 🤝 ¿Tienes un proyecto?
 
 Si quieres desarrollar una idea o producto digital, [conversemos por LinkedIn](https://www.linkedin.com/in/benjamin-mora-torres/). Podemos colaborar como **freelance**, construir el proyecto como **founders** o evaluar una participación mediante **equity**, según el alcance y la propuesta.
@@ -37,7 +44,7 @@ Estos son algunos de los proyectos que estoy desarrollando o manteniendo públic
 | Proyecto | Qué es | Link |
 |---|---|---|
 | 🧩 **InstaControls** | Extensión de Chrome con controles y utilidades para Instagram | [GitHub](https://github.com/bemtorres/InstaControls-extension) · [Chrome Web Store](https://chromewebstore.google.com/detail/instacontrols/nbedojpdjdplidlgkadaakphpgabmgho) |
-| 💥 **WebBlaster** | Extensión de Chrome con dinámica de disparos | [GitHub](https://github.com/bemtorres/webblaster-extension) |
+| 💥 **WebBlaster** | Extensión de Chrome con dinámica de disparos | [GitHub](https://github.com/bemtorres/webblaster-extension) · [Chrome Web Store](https://chromewebstore.google.com/detail/webblaster/dkmjlggemlaglimjingnmeedoiplnckg?pli=1) |
 
 ### Desarrollo y productos
 
@@ -57,13 +64,18 @@ Estos son algunos de los proyectos que estoy desarrollando o manteniendo públic
 
 ### ☕ Propuesta educativa Café y Código
 
-**Café y Código** es una propuesta educativa abierta para aprender programación, arquitectura de software e inteligencia artificial mediante recursos prácticos, proyectos y comunidades de aprendizaje.
+**Café y Código** es una propuesta educativa abierta para aprender programación, arquitectura de software, bases de datos e inteligencia artificial mediante recursos prácticos, proyectos, herramientas visuales y comunidades de aprendizaje.
+
+#### 🛠️ Herramientas de edición y modelado
+
+La propuesta incorpora herramientas visuales para que estudiantes y desarrolladores puedan diseñar, explicar y validar sus soluciones:
 
 | Proyecto | Qué es | Link |
 |---|---|---|
 | ☕ **Café y Código** | Plataforma educativa con cursos, rutas, material didáctico y proyectos de programación | [GitHub](https://github.com/bemtorres/cafe-codigo) · [cafeycodigo.org](https://cafeycodigo.org) |
 | 🧱 **4+1 Model** | Herramienta para diseñar modelos de arquitectura 4+1 | [GitHub](https://github.com/bemtorres/4plus1model) · [Sitio](https://4plus1model.cafeycodigo.org/) |
 | 🧭 **C4 Model** | Herramienta para diseñar modelos de arquitectura C4 | [GitHub](https://github.com/bemtorres/c4model) · [Sitio](https://c4model.cafeycodigo.org/) |
+| 🗃️ **CYC Relational DB Engine** | Editor visual para diseñar y explorar bases de datos relacionales | [Herramienta](https://cafeycodigo.org/engine/relational-database/) |
 | 🗣️ **Comunidad CHI** | Espacio para aprender a hablar en CHI | [GitHub](https://github.com/bemtorres/comunidad-chi) |
 | ⚖️ **Ley 21.719 Toolkit** | Investigación y herramientas de consulta sobre la Ley 21.719 | [GitHub](https://github.com/bemtorres/Ley-21719-Toolkit) |
 
